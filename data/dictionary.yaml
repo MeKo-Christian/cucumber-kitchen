@@ -1,0 +1,449 @@
+# 🥒 Cucumber Kitchen - Game Dictionary
+# Defines all words (ingredients, tools, spices) and recipes
+
+categories:
+  # 🟩 Ingredients - Raw materials that often need preparation
+  ingredients:
+    - name: cucumber
+      emoji: 🥒
+      requires_prep: true
+      prep_tools: [knife]
+
+    - name: tomato
+      emoji: 🍅
+      requires_prep: true
+      prep_tools: [knife]
+
+    - name: onion
+      emoji: 🧅
+      requires_prep: true
+      prep_tools: [knife]
+
+    - name: garlic
+      emoji: 🧄
+      requires_prep: true
+      prep_tools: [knife, press]
+
+    - name: rice
+      emoji: 🍚
+      requires_prep: false
+
+    - name: fish
+      emoji: 🐟
+      requires_prep: true
+      prep_tools: [knife]
+
+    - name: flour
+      emoji: 🌾
+      requires_prep: false
+
+    - name: yogurt
+      emoji: 🥛
+      requires_prep: false
+
+    - name: lettuce
+      emoji: 🥬
+      requires_prep: true
+      prep_tools: [knife]
+
+    - name: egg
+      emoji: 🥚
+      requires_prep: false
+
+    - name: cheese
+      emoji: 🧀
+      requires_prep: false
+
+    - name: bread
+      emoji: 🍞
+      requires_prep: true
+      prep_tools: [knife]
+
+    - name: lemon
+      emoji: 🍋
+      requires_prep: true
+      prep_tools: [knife]
+
+    - name: avocado
+      emoji: 🥑
+      requires_prep: true
+      prep_tools: [knife]
+
+    - name: carrot
+      emoji: 🥕
+      requires_prep: true
+      prep_tools: [knife]
+
+    - name: bell-pepper
+      emoji: 🫑
+      requires_prep: true
+      prep_tools: [knife]
+
+    - name: herbs
+      emoji: 🌿
+      requires_prep: true
+      prep_tools: [knife]
+
+    - name: cream
+      emoji: 🥛
+      requires_prep: false
+
+    - name: coconut-milk
+      emoji: 🥥
+      requires_prep: false
+
+    - name: mint
+      emoji: 🌱
+      requires_prep: true
+      prep_tools: [knife]
+
+    - name: dill
+      emoji: 🌾
+      requires_prep: true
+      prep_tools: [knife]
+
+  # 🟪 Tools - Enable actions like cutting, mixing, or cooking
+  tools:
+    - name: knife
+      emoji: 🔪
+
+    - name: pan
+      emoji: 🍳
+
+    - name: pot
+      emoji: 🫕
+
+    - name: oven
+      emoji: 🔥
+
+    - name: blender
+      emoji: 🌪️
+
+    - name: bowl
+      emoji: 🥣
+
+    - name: press
+      emoji: 🗜️
+
+  # 🟨 Concepts - Temporal or process steps
+  concepts:
+    - name: time
+      emoji: ⏰
+
+    - name: wait
+      emoji: ⏳
+
+    - name: rest
+      emoji: 💤
+
+  # 🟧 Spices - Modify or complete recipes
+  spices:
+    - name: salt
+      emoji: 🧂
+
+    - name: pepper
+      emoji: 🌶️
+
+    - name: sugar
+      emoji: 🍬
+
+    - name: oil
+      emoji: 🫒
+
+    - name: vinegar
+      emoji: 🧪
+
+    - name: soy-sauce
+      emoji: 🍶
+
+    - name: honey
+      emoji: 🍯
+
+    - name: mustard
+      emoji: 🟡
+
+    - name: paprika
+      emoji: 🌶️
+
+    - name: garlic-powder
+      emoji: 🧄
+
+    - name: cumin
+      emoji: 🟤
+
+    - name: lime-juice
+      emoji: 🟢
+
+# Recipe definitions
+recipes:
+  - name: Pickled Cucumbers
+    emoji: 🥒
+    description: Classic pickled cucumbers
+    ingredients:
+      - cucumber
+      - vinegar
+      - salt
+    tools: []
+    optional_ingredients:
+      - sugar
+      - garlic
+      - dill
+      - pepper
+    base_points: 10
+
+  - name: Cucumber Salad
+    emoji: 🥗
+    description: Fresh and crispy salad
+    ingredients:
+      - cucumber
+      - tomato
+      - oil
+    tools:
+      - knife
+    optional_ingredients:
+      - salt
+      - pepper
+      - lemon
+      - herbs
+      - onion
+      - cheese
+    base_points: 12
+
+  - name: Cucumber Dip
+    emoji: 🥣
+    description: Creamy yogurt dip
+    ingredients:
+      - cucumber
+      - yogurt
+      - garlic
+    tools:
+      - blender
+    optional_ingredients:
+      - salt
+      - dill
+      - lemon
+      - mint
+      - pepper
+    base_points: 14
+
+  - name: Sushi Roll
+    emoji: 🍣
+    description: Simple cucumber sushi
+    ingredients:
+      - cucumber
+      - rice
+      - fish
+    tools:
+      - knife
+    optional_ingredients:
+      - soy-sauce
+      - avocado
+      - carrot
+      - vinegar
+    base_points: 16
+
+  - name: Cucumber Bread
+    emoji: 🍞
+    description: Baked cucumber bread
+    ingredients:
+      - cucumber
+      - flour
+      - egg
+    tools:
+      - oven
+      - bowl
+    optional_ingredients:
+      - salt
+      - herbs
+      - cheese
+      - garlic
+      - oil
+    base_points: 15
+
+  - name: Garden Salad
+    emoji: 🥗
+    description: Mixed vegetable salad
+    ingredients:
+      - lettuce
+      - tomato
+      - cucumber
+      - oil
+    tools:
+      - knife
+      - bowl
+    optional_ingredients:
+      - salt
+      - vinegar
+      - carrot
+      - bell-pepper
+      - cheese
+      - herbs
+      - avocado
+    base_points: 14
+
+  - name: Cucumber Gazpacho
+    emoji: 🍲
+    description: Refreshing cold cucumber soup
+    ingredients:
+      - cucumber
+      - yogurt
+      - herbs
+    tools:
+      - blender
+      - bowl
+    optional_ingredients:
+      - garlic
+      - lemon
+      - salt
+      - pepper
+      - mint
+      - oil
+    base_points: 18
+
+  - name: Cucumber Sandwich
+    emoji: 🥪
+    description: Classic cucumber tea sandwich
+    ingredients:
+      - cucumber
+      - bread
+      - cream
+    tools:
+      - knife
+    optional_ingredients:
+      - salt
+      - pepper
+      - herbs
+      - lemon
+      - mustard
+    base_points: 12
+
+  - name: Cucumber Curry
+    emoji: 🍛
+    description: Spiced cucumber coconut curry
+    ingredients:
+      - cucumber
+      - coconut-milk
+      - onion
+    tools:
+      - knife
+      - pot
+    optional_ingredients:
+      - garlic
+      - cumin
+      - paprika
+      - salt
+      - oil
+      - tomato
+    base_points: 20
+
+  - name: Cucumber Spring Rolls
+    emoji: 🌯
+    description: Fresh cucumber vegetable rolls
+    ingredients:
+      - cucumber
+      - lettuce
+      - carrot
+    tools:
+      - knife
+    optional_ingredients:
+      - avocado
+      - herbs
+      - mint
+      - bell-pepper
+      - soy-sauce
+      - lime-juice
+    base_points: 17
+
+  - name: Cucumber Smoothie
+    emoji: 🥤
+    description: Refreshing green smoothie
+    ingredients:
+      - cucumber
+      - yogurt
+      - mint
+    tools:
+      - blender
+    optional_ingredients:
+      - honey
+      - lemon
+      - avocado
+      - herbs
+      - lime-juice
+    base_points: 15
+
+  - name: Stuffed Cucumbers
+    emoji: 🥒
+    description: Hollowed cucumbers filled with goodness
+    ingredients:
+      - cucumber
+      - cheese
+      - herbs
+    tools:
+      - knife
+      - bowl
+    optional_ingredients:
+      - garlic
+      - tomato
+      - onion
+      - cream
+      - salt
+      - pepper
+    base_points: 19
+
+  - name: Cucumber Kimchi
+    emoji: 🥬
+    description: Fermented spicy cucumber side dish
+    ingredients:
+      - cucumber
+      - garlic
+      - pepper
+    tools:
+      - knife
+      - bowl
+    optional_ingredients:
+      - salt
+      - vinegar
+      - sugar
+      - soy-sauce
+      - carrot
+    base_points: 16
+
+  - name: Cucumber Noodles
+    emoji: 🍜
+    description: Spiralized cucumber pasta alternative
+    ingredients:
+      - cucumber
+      - tomato
+      - oil
+    tools:
+      - knife
+    optional_ingredients:
+      - garlic
+      - herbs
+      - cheese
+      - lemon
+      - salt
+      - pepper
+      - avocado
+    base_points: 14
+
+  - name: Cucumber Bruschetta
+    emoji: 🍞
+    description: Toasted bread with cucumber topping
+    ingredients:
+      - cucumber
+      - bread
+      - tomato
+    tools:
+      - knife
+      - oven
+    optional_ingredients:
+      - garlic
+      - herbs
+      - cheese
+      - salt
+      - pepper
+      - oil
+    base_points: 13
+
+
